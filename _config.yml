@@ -1,3 +1,16 @@
 theme: jekyll-theme-minimal
-title: Mohith's Cloud & DevOps Projects
-description: I showcase my work here and other projects that I am interested in exploring can be found in my [GitHub](https://github.com/knightmare-bee?tab=projects) page.
+
+title: Mohith Harsha | Cloud & DevOps
+
+description: >
+  Cloud and DevOps enthusiast with 7 years of technical
+  support and operations experience. Building hands-on
+  projects in AWS, Linux, infrastructure automation,
+  CI/CD and containerization.
+
+show_downloads: false
+
+author: Mohith Harsha
+
+url: "https://knightmare-bee.github.io"
+baseurl: "/mohith_harsha.github.io"
